@@ -1,23 +1,121 @@
-### Hi, I'm Ashutosh 👋
+# Hi, I'm Ashutosh Rudraksh
 
-Software Engineer at **Uber** in New York, previously at **Meta Reality Labs**, Tekainos, and Dell Technologies.
+**Software Engineer @ Uber** · Ex-Meta Reality Labs · New York
 
-I build AI systems on production backends:
+I build **forward-deployed AI systems on production backends**: RAG/search, MCP tool use, agent evaluation gates, and the APIs that make them safe to ship.
 
-* **Retrieval and RAG.** Semantic search on PostgreSQL and pgvector over 180K+ records at Uber, plus hybrid BM25 and dense retrieval with cross encoder reranking.
-* **MCP and LLM tool use.** MCP servers for LLM tool orchestration across perception, evaluation, and testing pipelines at Meta Reality Labs.
-* **Backend and distributed systems.** FastAPI, Java and Spring Boot, Kafka, gRPC, Redis, Docker, Kubernetes, and AWS.
+[![Forward Deployed](https://img.shields.io/badge/Focus-Forward%20Deployed%20AI-111827?style=flat-square)](https://github.com/AshutoshRudraksh?tab=repositories)
+[![Applied AI](https://img.shields.io/badge/Focus-Applied%20AI-2563eb?style=flat-square)](https://github.com/AshutoshRudraksh/reflex)
+[![Backend](https://img.shields.io/badge/Focus-Backend%20Systems-0f766e?style=flat-square)](https://github.com/AshutoshRudraksh/trust-layer)
+[![RAG MCP Evals](https://img.shields.io/badge/Work-RAG%20%C2%B7%20MCP%20%C2%B7%20Evals-7c3aed?style=flat-square)](https://github.com/AshutoshRudraksh/hybrid-search-reranker)
 
-### Selected projects
+**Quick tour:** [Start here](#start-here) · [Featured work](#featured-work) · [How I work](#how-i-work) · [Role fit](#role-fit) · [Stack](#stack) · [Contact](#contact)
 
-* **[Hybrid Search Reranker](https://github.com/AshutoshRudraksh/hybrid-search-reranker)**: two stage search and RAG engine (BM25, dense vectors, Reciprocal Rank Fusion, cross encoder). 84% Recall@5 and 0.7955 nDCG@5 on BEIR SciFact.
-* **[NAVAI](https://github.com/AshutoshRudraksh/NAVAIv02)**: smartphone only navigation for visually impaired users, pairing on device detection (YOLOv8, Depth Anything) with cloud LLM scene reasoning. Top 16% of 1,000+ startups at an a16z backed accessibility hackathon.
-* **[Research Agent](https://github.com/AshutoshRudraksh/research-agent)**: LangGraph research loop running on a local Ollama model.
+## Start here
 
-### Stack
+| If you are hiring for... | Look at this first | Why it matters |
+|---|---|---|
+| **Forward Deployed Engineer** | [Reflex](https://github.com/AshutoshRudraksh/reflex) + [Pyx / Trust Layer](https://github.com/AshutoshRudraksh/trust-layer) | Customer-facing AI systems need contracts, gates, evidence, and human approval before action. |
+| **AI Engineer** | [Hybrid Search Reranker](https://github.com/AshutoshRudraksh/hybrid-search-reranker) + [Research Agent](https://github.com/AshutoshRudraksh/research-agent) | Hybrid retrieval, reranking, LangGraph tool loops, and measured evals instead of vibes. |
+| **Backend Engineer** | [Reflex](https://github.com/AshutoshRudraksh/reflex) + [Graph HITL Agent](https://github.com/AshutoshRudraksh/graph-hitl-agent) | Typed contracts, tiered routing, approval gates, and backend-agnostic decision flow. |
+| **Product-minded builder** | [NAVAI](https://github.com/AshutoshRudraksh/NAVAIv02) | A real accessibility product: smartphone-only navigation for visually impaired users. |
 
-Python, TypeScript, Java, SQL · FastAPI, Node.js, Spring Boot · PostgreSQL, pgvector, Redis, Kafka · Docker, Kubernetes, AWS · PyTorch, LangChain, LangGraph
+## Featured work
 
-### Contact
+### [Reflex](https://github.com/AshutoshRudraksh/reflex) — decision runtime for AI agents
+
+A backend-agnostic decision runtime: turn a repeated question into a typed contract, route it through a tiered cascade, learn from outcomes, and move trusted traffic to cheaper tiers.
+
+**Signal:** agent infrastructure, typed contracts, evals, verification, cost routing.
+
+### [Pyx / Trust Layer](https://github.com/AshutoshRudraksh/trust-layer) — every lesson stands trial
+
+A gate for agent memory: hidden-rubric grading by two judges, causal replay, a poison screen, human approval, and a bank of earned lessons served over MCP.
+
+**Proof:** in the frozen eval, earned lessons scored **0.625** vs **0.4375** for no-memory / raw traces.
+
+### [Hybrid Search Reranker](https://github.com/AshutoshRudraksh/hybrid-search-reranker) — two-stage search and RAG engine
+
+Dense vector search + BM25 lexical retrieval + Reciprocal Rank Fusion + cross-encoder reranking.
+
+**Proof:** **84% Recall@5** and **0.7955 nDCG@5** on BEIR SciFact.
+
+### [Research Agent](https://github.com/AshutoshRudraksh/research-agent) — LangGraph tool-use loop
+
+A two-node LangGraph loop where a local Ollama model (`qwen2.5:7b`) picks tools and LangGraph's ToolNode runs them.
+
+**Signal:** agent orchestration, local models, tool calling, practical LLM systems.
+
+### [NAVAI](https://github.com/AshutoshRudraksh/NAVAIv02) — navigation AI for visually impaired users
+
+Software-only navigation assistance for visually impaired users. Accessibility award-winning hack at HackOH/IO '24.
+
+**Signal:** product sense, mobile AI, human-centered deployment.
+
+### [Graph HITL Agent](https://github.com/AshutoshRudraksh/graph-hitl-agent) — human approval for risky tool calls
+
+A LangGraph demo of human-in-the-loop approval for risky agent actions.
+
+**Signal:** the pattern FDE and platform teams need when agents stop chatting and start acting.
+
+## How I work
+
+```mermaid
+flowchart LR
+  A[User / customer intent] --> B[Typed contract]
+  B --> C[Retrieve + tool use]
+  C --> D{Eval + risk gate}
+  D -->|safe| E[Execute]
+  D -->|risky| F[Human approval]
+  F --> E
+  E --> G[Measured outcome]
+  G --> H[Earn trust / route cheaper]
+  H --> B
+```
+
+My rule is simple: **generation is cheap; verified action is the product.** If an agent can affect money, data, messages, or production systems, it needs evidence, gates, and a human path for the risky edge.
+
+## Role fit
+
+<details>
+<summary><strong>Forward Deployed Engineering</strong> — click to expand</summary>
+
+- I like the seam between customer reality and engineering: ambiguous problem, production constraints, fast prototype, measurable outcome.
+- My projects are built around deployment questions: What can the agent do? What must it never do? What evidence proves it worked?
+- Best examples: Reflex, Pyx / Trust Layer, NAVAI.
+
+</details>
+
+<details>
+<summary><strong>Applied AI</strong> — click to expand</summary>
+
+- RAG and semantic search: PostgreSQL + pgvector over 180K+ records at Uber; hybrid BM25/dense retrieval and reranking in open source.
+- MCP and LLM tool use: MCP servers for tool orchestration across perception, evaluation, and testing pipelines at Meta Reality Labs.
+- Agent systems: LangGraph loops, local-model tool use, eval gates, and memory admission control.
+
+</details>
+
+<details>
+<summary><strong>Backend Systems</strong> — click to expand</summary>
+
+- Production backend stack: Python, FastAPI, TypeScript, Java / Spring Boot, SQL.
+- Systems tools: PostgreSQL, pgvector, Redis, Kafka, gRPC, Docker, Kubernetes, AWS.
+- I care about contracts, observability, failure modes, and making AI features behave like real software.
+
+</details>
+
+## Stack
+
+**Languages:** Python · TypeScript · Java · SQL
+
+**AI / Agents:** LangGraph · LangChain · MCP · RAG · pgvector · PyTorch · Ollama
+
+**Backend:** FastAPI · Node.js · Spring Boot · PostgreSQL · Redis · Kafka · gRPC
+
+**Infra:** Docker · Kubernetes · AWS
+
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ashutosh1100) · rudrakshashutosh@gmail.com
+
+If you are building AI systems that have to work in the real world, I am interested.

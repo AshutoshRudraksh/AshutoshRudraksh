@@ -22,37 +22,51 @@ I build **forward-deployed AI systems on production backends**: RAG/search, MCP 
 
 ## Featured work
 
-### [Reflex](https://github.com/AshutoshRudraksh/reflex) — decision runtime for AI agents
+> If a project here is useful to you, **star it** — the counts under each project are live, and stars are how other builders and hiring teams find the work.
+
+### [Reflex](https://github.com/AshutoshRudraksh/reflex)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/reflex?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/reflex/stargazers) — decision runtime for AI agents
 
 A backend-agnostic decision runtime: turn a repeated question into a typed contract, route it through a tiered cascade, learn from outcomes, and move trusted traffic to cheaper tiers.
 
 **Signal:** agent infrastructure, typed contracts, evals, verification, cost routing.
 
-### [Pyx / Trust Layer](https://github.com/AshutoshRudraksh/trust-layer) — every lesson stands trial
+### [Pyx / Trust Layer](https://github.com/AshutoshRudraksh/trust-layer)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/trust-layer?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/trust-layer/stargazers) — every lesson stands trial
 
 A gate for agent memory: hidden-rubric grading by two judges, causal replay, a poison screen, human approval, and a bank of earned lessons served over MCP.
 
 **Proof:** in the frozen eval, earned lessons scored **0.625** vs **0.4375** for no-memory / raw traces.
 
-### [Hybrid Search Reranker](https://github.com/AshutoshRudraksh/hybrid-search-reranker) — two-stage search and RAG engine
+### [Hybrid Search Reranker](https://github.com/AshutoshRudraksh/hybrid-search-reranker)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/hybrid-search-reranker?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/hybrid-search-reranker/stargazers) — two-stage search and RAG engine
 
 Dense vector search + BM25 lexical retrieval + Reciprocal Rank Fusion + cross-encoder reranking.
 
 **Proof:** **84% Recall@5** and **0.7955 nDCG@5** on BEIR SciFact.
 
-### [Research Agent](https://github.com/AshutoshRudraksh/research-agent) — LangGraph tool-use loop
+### [Research Agent](https://github.com/AshutoshRudraksh/research-agent)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/research-agent?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/research-agent/stargazers) — LangGraph tool-use loop
 
 A two-node LangGraph loop where a local Ollama model (`qwen2.5:7b`) picks tools and LangGraph's ToolNode runs them.
 
 **Signal:** agent orchestration, local models, tool calling, practical LLM systems.
 
-### [NAVAI](https://github.com/AshutoshRudraksh/NAVAIv02) — navigation AI for visually impaired users
+### [NAVAI](https://github.com/AshutoshRudraksh/NAVAIv02)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/NAVAIv02?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/NAVAIv02/stargazers) — navigation AI for visually impaired users
 
 Software-only navigation assistance for visually impaired users. Accessibility award-winning hack at HackOH/IO '24.
 
 **Signal:** product sense, mobile AI, human-centered deployment.
 
-### [Graph HITL Agent](https://github.com/AshutoshRudraksh/graph-hitl-agent) — human approval for risky tool calls
+### [Graph HITL Agent](https://github.com/AshutoshRudraksh/graph-hitl-agent)
+
+[![Stars](https://img.shields.io/github/stars/AshutoshRudraksh/graph-hitl-agent?style=flat-square&label=%E2%AD%90%20stars)](https://github.com/AshutoshRudraksh/graph-hitl-agent/stargazers) — human approval for risky tool calls
 
 A LangGraph demo of human-in-the-loop approval for risky agent actions.
 
@@ -113,6 +127,20 @@ My rule is simple: **generation is cheap; verified action is the product.** If a
 **Backend:** FastAPI · Node.js · Spring Boot · PostgreSQL · Redis · Kafka · gRPC
 
 **Infra:** Docker · Kubernetes · AWS
+
+## The Open Door
+
+Most people send a connection request. I'd rather have a conversation.
+
+[![Book a coffee chat](https://img.shields.io/badge/%E2%98%95%20Book%20a%20coffee%20chat-15%20minutes%2C%20one%20real%20problem-b45309?style=for-the-badge)](https://calendly.com/rudrakshashutosh)
+
+Bring one of these:
+
+- a gnarly agent failure you can't explain
+- a search or RAG system that lies to you politely
+- a role where the work above sounds useful
+
+No pitch decks. Fifteen minutes, both of us leave smarter.
 
 ## Contact
 
